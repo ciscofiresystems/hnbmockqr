@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Nunito:wght@200;300;400;500;600;700;800;900;1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+  
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: black;
+}
+
+.main {
+    width: 100vw;
+    min-height: 100vh;
+    position: fixed;
+    display: flex;
+    padding: 120px 24px 160px 24px;
+    pointer-events: none;
+        max-width: 1200px; /* Or 1140px, 1280px, 1440px */
+        margin: 0 auto; /* Centers the container */
+        padding: 0 20px; /* Prevents content from touching edges */
+}
+
+.navbar {
+    @apply m-auto mt-4 bg-white shadow-[0_5px_10px_rgba(0,0,0,0.20)] rounded-full pl-7 flex items-center justify-between w-[90%] max-w-4xl z-50 text-[15px] h-[54px];
+    color: #1E1E1E;
+}
+
+.nav_links {
+    @apply hidden md:flex gap-6 flex-grow justify-center;
+}
+
+.nav_contact {
+    @apply hidden md:block w-auto text-white rounded-[35px_70px_70px_35px] transition delay-150 duration-300 ease-in-out hover:-translate-x-1 hover:scale-110 bg-fae_blue px-6 h-full mr-2 py-2;
+}
+
+.nav_hamburger_button {
+    @apply text-gray-700 hover:text-blue-500 transition-transform duration-300 pr-7 ease-in-out;
+}
+
+.nav_dropdown {
+    @apply absolute top-20 left-0 w-full bg-white shadow-xl z-40 transition-all duration-300 ease-in-out flex flex-col rounded-xl border border-gray-300 items-center justify-center py-4;
+}
+
+.dropdown_contact_btn {
+    @apply w-full text-white px-6 py-3 rounded-full font-medium transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 mt-4;
+    background-color: #253DFF;
+
+}
+
+.bg-mainServiceCard {
+    background-image: url('/images/mainServiceCard.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .bg-techServiceCard {
+    background-image: url('/images/tech.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .bg-designServiceCard {
+    background-image: url('/images/design.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .bg-cybersecServiceCard {
+    background-image: url('/images/cybersec.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+
+  .icon_bold {
+    stroke: rgb(2, 6, 23);
+    stroke-width: 2;
+  }
+
+  .icon_bold_services {
+    stroke: #253DFF;
+    stroke-width: 2;
+  }
+
+  .form_select {
+    @apply block w-full appearance-none rounded-full border  px-3 py-3 placeholder-gray-500 focus:z-10 focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm;
+  }
+
+  .form_select option {
+    @apply text-gray-500;
+  }
+
+  .all_link_sublinks {
+    @apply font-light text-[#787878] hover:underline lg:tracking-[-2px] tracking-[-1px] lg:text-[32px] md:text-lg sm:text-base text-sm;
+  }
+
+  .all_links {
+    @apply flex justify-end items-center md:space-x-10 space-x-5  w-full;
+  }
+
+  .main_links {
+    @apply text-left md:tracking-[-2px] tracking-[-1px] lg:text-[48px] md:text-3xl sm:text-xl text-base;
+  }
+  
+.link_images {
+    @apply lg:w-[150px] md:w-[100px] sm:w-[90px] w-16;
+}
+
+input, textarea, select {
+    @apply sm:text-sm text-xs;
+}
+
+/* SideBar */
+.sidebar_left { 
+    /* width: 25%;  */
+    /* height: 50px;  */
+    /* min-height: 200px;  */
+    /* overflow: auto; */
+   /* @apply bg-fae_blue; */
+   @apply bg-fae_blue;
+
+    color: #ffffff; 
+    position: fixed; 
+    top: 70px; 
+    font-size: 25px; 
+    z-index: 10;
+} 
+
+.sidebar_right { 
+    /* width: 25%;  */
+    /* height: 50px;  */
+    /* min-height: 200px;  */
+    /* overflow: auto; */
+    color: #ffffff; 
+    position: fixed; 
+    top: 30px; 
+    right: 30px;
+    font-size: 25px; 
+    z-index: 10;
+} 
+
+.main_logo {
+    @apply sm:w-96 w-64 m-auto mt-10 mb-10;
+}
+
+.socials {
+    @apply inline-block m-auto sm:w-16 w-10 drop-shadow-[5px_5px_1px_rgba(0,0,0,0.30)] cursor-pointer mx-2;
+}
+
+/* Slider  */
+
+.slider-container {
+  width: 90%;              /* responsive width */
+  max-width: 360px;        /* cap for large screens */
+  height: 64px;
+  background: #d1d5db;
+  border-radius: 40px;
+  box-shadow:
+    0 0 0 3px #ffffff,
+    inset 6px 6px 8px #a0a5b5,
+    inset -6px -6px 8px #f9faff;
+  position: relative;
+  margin: 40px auto;
+  user-select: none;
+  cursor: pointer;
+  overflow: visible;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: box-shadow 0.3s ease;
+}
+
+
+.slider-container:active {
+  /* subtle pressed effect */
+  box-shadow:
+    0 0 0 3px #ffffff,
+    inset 4px 4px 6px #8f94a3,
+    inset -4px -4px 6px #ffffff;
+}
+
+.knob {
+  position: absolute;
+  top: -14px; /* pull knob up */
+  left: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  transform: none;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+  touch-action: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  /* box-shadow:
+    6px 6px 12px #a1a8b8,
+    -6px -6px 12px #ffffff; */
+  z-index: 2;
+}
+
+
+
+
+
+
+.knob.dragging {
+  background: #d9dff7;
+  box-shadow:
+    inset 4px 4px 6px #8a92b1,
+    inset -4px -4px 6px #f0f4ff;
+}
+
+.label {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #606774;
+  font-weight: 600;
+  font-size: 18px;
+  pointer-events: none;
+  transition: color 0.3s ease;
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+.label.completed {
+  color: #4caf50;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .knob {
+    width: 52px;
+    height: 52px;
+  }
+
+  .slider-container {
+    height: 56px;
+    border-radius: 32px;
+  }
+
+  .label {
+    font-size: 16px;
+  }
+}
